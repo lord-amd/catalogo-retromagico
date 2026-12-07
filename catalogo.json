@@ -1,6 +1,6 @@
 {
  "canal": "RETROMAGICO",
- "generado": "2026-12-07 15:14",
+ "generado": "2026-12-07 17:11",
  "inicio_canal": "2020-12-23",
  "periodo": {
   "desde": "2025-12-08",
@@ -581,17 +581,160 @@
    "horarios_texto": ""
   },
   {
-   "nombre": "Batman",
-   "nombre_original": "Batman",
-   "anio": 1966,
+   "nombre": "Batman del futuro",
+   "nombre_original": "Batman Beyond",
+   "anio": 1999,
    "generos": [
-    "Sci-Fi & Fantasy",
-    "Comedia",
-    "Action & Adventure"
+    "Animación",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
    ],
-   "descripcion": "El millonario Bruno Díaz y su pupilo Ricardo Tapia se dedican a luchar contra el mal ocultando su identidad bajo las máscaras de Batman y Robin.",
-   "caratula": "https://image.tmdb.org/t/p/w342/1ZEJuuDh0Zpi5ELM3Zev0GBhQ3R.jpg",
-   "tmdb_id": 2287,
+   "descripcion": "Impulsado por el remordimiento y la venganza, un estudiante de secundaria llamado Terry McGinnis revive el papel de Batman. Bajo la supervisión de un anciano Bruno Diaz, lucha contra el crimen en una Gótica dura y futurista.",
+   "caratula": "https://image.tmdb.org/t/p/w342/qAcF9tpWip7BGNad0NtUdt2ZWAz.jpg",
+   "tmdb_id": 513,
+   "se_paso_en_periodo": true,
+   "fechas_en_periodo": [
+    [
+     "2025-12-13",
+     "2025-12-14"
+    ],
+    [
+     "2025-12-20",
+     "2025-12-21"
+    ],
+    [
+     "2025-12-27",
+     "2025-12-28"
+    ],
+    [
+     "2026-07-05",
+     "2026-07-05"
+    ],
+    [
+     "2026-07-11",
+     "2026-07-12"
+    ],
+    [
+     "2026-07-18",
+     "2026-07-19"
+    ],
+    [
+     "2026-07-25",
+     "2026-07-26"
+    ],
+    [
+     "2026-08-01",
+     "2026-08-02"
+    ],
+    [
+     "2026-08-08",
+     "2026-08-09"
+    ],
+    [
+     "2026-08-15",
+     "2026-08-16"
+    ],
+    [
+     "2026-08-22",
+     "2026-08-23"
+    ],
+    [
+     "2026-08-29",
+     "2026-08-30"
+    ],
+    [
+     "2026-09-05",
+     "2026-09-06"
+    ],
+    [
+     "2026-09-12",
+     "2026-09-13"
+    ],
+    [
+     "2026-09-19",
+     "2026-09-20"
+    ],
+    [
+     "2026-09-26",
+     "2026-09-27"
+    ],
+    [
+     "2026-10-03",
+     "2026-10-04"
+    ],
+    [
+     "2026-10-10",
+     "2026-10-11"
+    ],
+    [
+     "2026-10-17",
+     "2026-10-18"
+    ],
+    [
+     "2026-10-24",
+     "2026-10-25"
+    ],
+    [
+     "2026-11-01",
+     "2026-11-01"
+    ],
+    [
+     "2026-11-07",
+     "2026-11-08"
+    ],
+    [
+     "2026-11-14",
+     "2026-11-15"
+    ],
+    [
+     "2026-11-21",
+     "2026-11-22"
+    ],
+    [
+     "2026-11-28",
+     "2026-11-29"
+    ],
+    [
+     "2026-12-05",
+     "2026-12-06"
+    ]
+   ],
+   "dias_en_periodo": 50,
+   "veces_desde_inicio": 289,
+   "emisiones_desde_inicio": 411,
+   "primera_vez": "2021-04-02",
+   "ultima_vez": "2026-12-06",
+   "carpeta": "Batman del Futuro",
+   "se_pasa_ahora": true,
+   "horarios": [
+    {
+     "dia": "Sábado",
+     "horas": [
+      "07:33"
+     ]
+    },
+    {
+     "dia": "Domingo",
+     "horas": [
+      "07:30"
+     ]
+    }
+   ],
+   "horarios_texto": "Sáb 07:33 | Dom 07:30"
+  },
+  {
+   "nombre": "Batman: La Serie Animada",
+   "nombre_original": "Batman: The Animated Series",
+   "anio": 1992,
+   "generos": [
+    "Action & Adventure",
+    "Animación",
+    "Drama",
+    "Misterio"
+   ],
+   "descripcion": "Considerada la mejor adaptación de Batman a la pantalla, esta serie de Bruce W. Timm narraba en un tono oscuro y adulto la historia del héroe de DC Comics, Batman, presentando una Gotham inspirada en la de la película de Tim Burton.",
+   "caratula": "https://image.tmdb.org/t/p/w342/gcOV7JFbJpNqH8mzSuL8jG1WVy4.jpg",
+   "tmdb_id": 2098,
    "se_paso_en_periodo": true,
    "fechas_en_periodo": [
     [
@@ -825,148 +968,6 @@
     }
    ],
    "horarios_texto": "Sáb 08:03 | Dom 08:00"
-  },
-  {
-   "nombre": "Batman del futuro",
-   "nombre_original": "Batman Beyond",
-   "anio": 1999,
-   "generos": [
-    "Animación",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "descripcion": "Impulsado por el remordimiento y la venganza, un estudiante de secundaria llamado Terry McGinnis revive el papel de Batman. Bajo la supervisión de un anciano Bruno Diaz, lucha contra el crimen en una Gótica dura y futurista.",
-   "caratula": "https://image.tmdb.org/t/p/w342/qAcF9tpWip7BGNad0NtUdt2ZWAz.jpg",
-   "tmdb_id": 513,
-   "se_paso_en_periodo": true,
-   "fechas_en_periodo": [
-    [
-     "2025-12-13",
-     "2025-12-14"
-    ],
-    [
-     "2025-12-20",
-     "2025-12-21"
-    ],
-    [
-     "2025-12-27",
-     "2025-12-28"
-    ],
-    [
-     "2026-07-05",
-     "2026-07-05"
-    ],
-    [
-     "2026-07-11",
-     "2026-07-12"
-    ],
-    [
-     "2026-07-18",
-     "2026-07-19"
-    ],
-    [
-     "2026-07-25",
-     "2026-07-26"
-    ],
-    [
-     "2026-08-01",
-     "2026-08-02"
-    ],
-    [
-     "2026-08-08",
-     "2026-08-09"
-    ],
-    [
-     "2026-08-15",
-     "2026-08-16"
-    ],
-    [
-     "2026-08-22",
-     "2026-08-23"
-    ],
-    [
-     "2026-08-29",
-     "2026-08-30"
-    ],
-    [
-     "2026-09-05",
-     "2026-09-06"
-    ],
-    [
-     "2026-09-12",
-     "2026-09-13"
-    ],
-    [
-     "2026-09-19",
-     "2026-09-20"
-    ],
-    [
-     "2026-09-26",
-     "2026-09-27"
-    ],
-    [
-     "2026-10-03",
-     "2026-10-04"
-    ],
-    [
-     "2026-10-10",
-     "2026-10-11"
-    ],
-    [
-     "2026-10-17",
-     "2026-10-18"
-    ],
-    [
-     "2026-10-24",
-     "2026-10-25"
-    ],
-    [
-     "2026-11-01",
-     "2026-11-01"
-    ],
-    [
-     "2026-11-07",
-     "2026-11-08"
-    ],
-    [
-     "2026-11-14",
-     "2026-11-15"
-    ],
-    [
-     "2026-11-21",
-     "2026-11-22"
-    ],
-    [
-     "2026-11-28",
-     "2026-11-29"
-    ],
-    [
-     "2026-12-05",
-     "2026-12-06"
-    ]
-   ],
-   "dias_en_periodo": 50,
-   "veces_desde_inicio": 289,
-   "emisiones_desde_inicio": 411,
-   "primera_vez": "2021-04-02",
-   "ultima_vez": "2026-12-06",
-   "carpeta": "Batman del Futuro",
-   "se_pasa_ahora": true,
-   "horarios": [
-    {
-     "dia": "Sábado",
-     "horas": [
-      "07:33"
-     ]
-    },
-    {
-     "dia": "Domingo",
-     "horas": [
-      "07:30"
-     ]
-    }
-   ],
-   "horarios_texto": "Sáb 07:33 | Dom 07:30"
   },
   {
    "nombre": "Beetlejuice",
