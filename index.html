@@ -185,6 +185,11 @@ button,input,select,textarea{font:inherit;color:inherit}
   <p class="nota">Si ya está en el catálogo te avisamos acá mismo, así no recomendás algo que ya pasamos.</p>
 </section>
 
+<style>
+.firma{position:fixed;z-index:100;background:var(--hondo);color:var(--amar);border:2px solid var(--amar);border-radius:8px;padding:8px 14px;font-family:VT323,monospace;font-size:24px;white-space:nowrap;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.4);opacity:0;transition:opacity .15s}
+.firma.ver{opacity:1}
+</style>
+<div class="firma" id="firma" aria-hidden="true">Creado con nostalgia y a pulmón ♥</div>
 <footer class="osd" style="padding:10px max(4vw,16px) 24px;color:var(--suave);font-size:18px" id="pie"></footer>
 
 <script>
@@ -322,6 +327,25 @@ $("mas").onclick = () => { mostrar += PASO; render(); };
 $("t-series").onclick = () => pestana("series");
 $("t-pelis").onclick = () => pestana("pelis");
 $("t-reco").onclick = () => pestana("reco");
+
+// clic derecho: en vez del menú del navegador, la firma (en los campos del formulario se deja, para poder pegar)
+const firma = $("firma");
+let tFirma = 0;
+document.addEventListener("contextmenu", e => {
+  if (e.target.closest("input, textarea")) return;
+  e.preventDefault();
+  const x = Math.min(e.clientX + 12, innerWidth - firma.offsetWidth - 8), y = Math.min(e.clientY + 12, innerHeight - firma.offsetHeight - 8);
+  firma.style.left = Math.max(8, x) + "px"; firma.style.top = Math.max(8, y) + "px";
+  firma.classList.add("ver"); clearTimeout(tFirma); tFirma = setTimeout(() => firma.classList.remove("ver"), 1800);
+});
+document.addEventListener("click", () => firma.classList.remove("ver"));
+// atajos de las herramientas de desarrollador / ver código fuente / guardar
+document.addEventListener("keydown", e => {
+  const k = e.key.toLowerCase(), ctrl = e.ctrlKey || e.metaKey;
+  if (e.key === "F12" || (ctrl && e.shiftKey && ["i", "j", "c", "k"].includes(k)) || (ctrl && ["u", "s"].includes(k)) ||
+      (e.metaKey && e.altKey && ["i", "j", "c", "u"].includes(k))) e.preventDefault();
+});
+document.addEventListener("dragstart", e => { if (e.target.tagName === "IMG") e.preventDefault(); });
 
 // recomendaciones
 const emailOk = s => /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(s);
