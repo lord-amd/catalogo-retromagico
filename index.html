@@ -14,12 +14,11 @@
    PICTURE: la ficha a la derecha, como una tapa de VHS que se ilumina al pasar el mouse.
    COLOUR and TYPE: azul VCR dominante, blanco de pantalla, amarillo OSD de acento; VT323 + Archivo.
    LAYOUT: cabecera con números, pestañas, filtros, lista a la izquierda y ficha fija a la derecha. */
-:root{color-scheme:dark;--azul:#1838b8;--azul2:#1430a0;--hondo:#0e2475;--tinta:#fff;--suave:#c9d4ff;--amar:#ffd23f;--rojo:#ff5a4e;--linea:rgba(255,255,255,.18)}
+:root{color-scheme:normal;--azul:#1838b8;--azul2:#1430a0;--hondo:#0e2475;--tinta:#fff;--suave:#c9d4ff;--amar:#ffd23f;--rojo:#ff5a4e;--linea:rgba(255,255,255,.18)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html,body{margin:0}
-body{background:var(--azul);color:var(--tinta);font:12px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px);z-index:50}
+html,body{margin:0;background:transparent}
+body{color:var(--tinta);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
 .osd{font-family:VT323,ui-monospace,monospace;letter-spacing:.02em}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--amar);outline-offset:2px}
@@ -30,18 +29,18 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 <style>
 .cab{padding:22px max(4vw,16px) 10px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between}
-.cab h1{margin:0;font-size:clamp(30px,4.2vw,45px);line-height:.9;font-weight:400}
+.cab h1{margin:0;font-size:clamp(40px,6vw,64px);line-height:.9;font-weight:400}
 .cab h1 b{color:var(--amar);font-weight:400}
-.cab .sub{color:var(--suave);font-size:12px;margin-top:4px}
+.cab .sub{color:var(--suave);margin-top:4px}
 .nums{display:flex;gap:26px;flex-wrap:wrap}
-.nums div{font-size:11px;color:var(--suave)}
-.nums strong{display:block;font-family:VT323,monospace;font-size:31px;line-height:1;color:var(--tinta);font-weight:400}
+.nums div{font-size:15px;color:var(--suave)}
+.nums strong{display:block;font-family:VT323,monospace;font-size:44px;line-height:1;color:var(--tinta);font-weight:400}
 .rec{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--rojo);margin-right:8px;animation:pt 1.6s steps(2) infinite}
 @keyframes pt{50%{opacity:.15}}
 </style>
 <header class="cab">
   <div>
-    <div class="osd" style="font-size:15px;color:var(--amar)"><span class="rec"></span>CH 03 ▶ PLAY</div>
+    <div class="osd" style="font-size:22px;color:var(--amar)"><span class="rec"></span>CH 03 ▶ PLAY</div>
     <h1 class="osd">RETRO<b>MAGICO</b> · CATÁLOGO</h1>
     <div class="sub">Todo lo que pasa y pasó por el canal desde el 23/12/2020.</div>
   </div>
@@ -50,14 +49,14 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 <style>
 .tabs{display:flex;gap:4px;padding:0 max(4vw,16px);border-bottom:2px solid var(--amar);flex-wrap:wrap}
-.tabs button{background:var(--hondo);border:0;padding:10px 20px;min-height:34px;cursor:pointer;font-family:VT323,monospace;font-size:18px;color:var(--suave);border-radius:6px 6px 0 0}
+.tabs button{background:var(--hondo);border:0;padding:10px 20px;min-height:44px;cursor:pointer;font-family:VT323,monospace;font-size:26px;color:var(--suave);border-radius:6px 6px 0 0}
 .tabs button[aria-selected=true]{background:var(--amar);color:var(--hondo)}
 .filt{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:14px max(4vw,16px)}
-.filt input[type=search],.filt select{background:var(--hondo);border:1px solid var(--linea);border-radius:6px;padding:9px 12px;min-height:34px;font-size:11px}
+.filt input[type=search],.filt select{background:var(--hondo);border:1px solid var(--linea);border-radius:6px;padding:9px 12px;min-height:44px;font-size:16px}
 .filt input[type=search]{flex:1 1 220px}
-.filt label.chk{display:flex;gap:8px;align-items:center;cursor:pointer;min-height:34px}
-.filt input[type=checkbox]{width:16px;height:16px;accent-color:var(--amar)}
-.cuenta{margin-left:auto;color:var(--suave);font-size:11px}
+.filt label.chk{display:flex;gap:8px;align-items:center;cursor:pointer;min-height:44px}
+.filt input[type=checkbox]{width:20px;height:20px;accent-color:var(--amar)}
+.cuenta{margin-left:auto;color:var(--suave);font-size:15px}
 </style>
 <nav class="tabs" role="tablist">
   <button role="tab" id="t-series" aria-selected="true">SERIES</button>
@@ -82,19 +81,19 @@ button,input,select,textarea{font:inherit;color:inherit}
   </div>
 
 <style>
-.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);gap:24px;padding:0 max(4vw,16px) 40px;align-items:start}
+.cat{display:grid;grid-template-columns:minmax(0,52fr) minmax(360px,48fr);gap:24px;padding:0 max(4vw,16px) 40px;align-items:start}
 .lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linea)}
 .lista li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:10px 12px;border-bottom:1px solid var(--linea);cursor:pointer;align-items:center}
 .lista li:hover,.lista li.act{background:var(--hondo)}
 .lista li.act{box-shadow:inset 4px 0 0 var(--amar)}
 .lista .n{font-weight:600;overflow-wrap:anywhere}
-.lista .m{grid-column:1;color:var(--suave);font-size:11px}
-.lista .v{grid-row:1/3;grid-column:2;text-align:right;font-family:VT323,monospace;font-size:17px;line-height:1;white-space:nowrap}
-.lista .v small{display:block;font-family:Archivo,sans-serif;font-size:11px;color:var(--suave)}
-.tag{display:inline-block;font-size:11px;font-weight:800;padding:1px 7px;border-radius:4px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+.lista .m{grid-column:1;color:var(--suave);font-size:14px}
+.lista .v{grid-row:1/3;grid-column:2;text-align:right;font-family:VT323,monospace;font-size:24px;line-height:1;white-space:nowrap}
+.lista .v small{display:block;font-family:Archivo,sans-serif;font-size:12px;color:var(--suave)}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:1px 7px;border-radius:4px;margin-left:8px;vertical-align:2px;white-space:nowrap}
 .tag.on{background:var(--rojo);color:#fff}
 .tag.y{background:var(--amar);color:var(--hondo)}
-.mas{display:block;margin:16px auto 0;background:var(--hondo);border:1px solid var(--linea);border-radius:6px;padding:10px 22px;min-height:34px;cursor:pointer}
+.mas{display:block;margin:16px auto 0;background:var(--hondo);border:1px solid var(--linea);border-radius:6px;padding:10px 22px;min-height:44px;cursor:pointer}
 .vacio{padding:40px 12px;color:var(--suave);text-align:center}
 </style>
   <div class="cat">
@@ -104,25 +103,25 @@ button,input,select,textarea{font:inherit;color:inherit}
     </div>
 
 <style>
-.ficha{position:sticky;top:12px;background:var(--hondo);border:2px solid var(--amar);border-radius:10px;padding:16px;max-height:calc(100vh - 24px);overflow:auto}
-.ficha .tapa{aspect-ratio:2/3;width:58%;max-width:220px;float:right;margin:0 0 10px 14px;border-radius:6px;background:var(--azul2) center/cover no-repeat;display:grid;place-items:center;color:var(--suave);font-family:VT323,monospace;font-size:17px;text-align:center;box-shadow:0 8px 18px rgba(0,0,0,.35)}
-.ficha h2{margin:0;font-size:18px;line-height:1.1}
-.ficha .orig{color:var(--suave);font-size:11px;margin-top:4px}
+.ficha{position:relative;top:0;transition:top .3s ease;background:var(--hondo);border:2px solid var(--amar);border-radius:10px;padding:20px}
+.ficha .tapa{aspect-ratio:2/3;width:45%;max-width:260px;float:right;margin:0 0 10px 14px;border-radius:6px;background:var(--azul2) center/cover no-repeat;display:grid;place-items:center;color:var(--suave);font-family:VT323,monospace;font-size:24px;text-align:center;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.ficha h2{margin:0;font-size:26px;line-height:1.1}
+.ficha .orig{color:var(--suave);font-size:14px;margin-top:4px}
 .ficha .gens{margin:8px 0;display:flex;flex-wrap:wrap;gap:6px}
-.ficha .gens span{font-size:11px;border:1px solid var(--linea);border-radius:20px;padding:2px 10px}
-.ficha .desc{clear:both;font-size:11px;color:#e9eeff;margin:10px 0}
-.ficha dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:12px 0 0;padding-top:12px;border-top:1px dashed var(--linea);font-size:11px}
+.ficha .gens span{font-size:13px;border:1px solid var(--linea);border-radius:20px;padding:2px 10px}
+.ficha .desc{clear:both;font-size:15px;color:#e9eeff;margin:10px 0}
+.ficha dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:12px 0 0;padding-top:12px;border-top:1px dashed var(--linea);font-size:15px}
 .ficha dt{color:var(--suave)}
 .ficha dd{margin:0;font-weight:600}
 .ficha .grilla{margin-top:12px;border-top:1px dashed var(--linea);padding-top:10px}
 .ficha .grilla div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}
-.ficha .grilla .h{font-family:VT323,monospace;font-size:15px;color:var(--amar);text-align:right}
+.ficha .grilla .h{font-family:VT323,monospace;font-size:22px;color:var(--amar);text-align:right}
 .ficha .cerrar{display:none}
 .ficha .vacia{text-align:center;color:var(--suave);padding:30px 0}
-.ficha .vacia .osd{font-size:24px;color:var(--amar)}
+.ficha .vacia .osd{font-size:34px;color:var(--amar)}
 @media(max-width:820px){
  .cat{grid-template-columns:minmax(0,1fr)}
- .ficha{position:fixed;inset:auto 0 0 0;top:auto;max-height:78vh;border-radius:14px 14px 0 0;border-width:2px 0 0;z-index:40;transform:translateY(105%);transition:transform .25s}
+ .ficha{position:fixed;inset:auto 0 0 0;top:auto!important;max-height:78vh;overflow:auto;border-radius:14px 14px 0 0;border-width:2px 0 0;z-index:40;transform:translateY(105%);transition:transform .25s}
  .ficha.abierta{transform:none}
  .ficha .cerrar{display:block;margin-left:auto;background:var(--amar);color:var(--hondo);border:0;border-radius:6px;padding:6px 14px;min-height:40px;font-weight:800;margin-bottom:8px}
  .ficha .tapa{width:40%}
@@ -137,20 +136,20 @@ button,input,select,textarea{font:inherit;color:inherit}
 <style>
 .reco{padding:20px max(4vw,16px) 50px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1240px}
 .reco .intro{grid-column:1/-1;max-width:70ch}
-.reco .intro h2{font-family:VT323,monospace;font-weight:400;font-size:29px;margin:0;line-height:1}
+.reco .intro h2{font-family:VT323,monospace;font-weight:400;font-size:42px;margin:0;line-height:1}
 .reco form{background:var(--hondo);border:2px solid var(--linea);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
-.reco h3{margin:0;font-family:VT323,monospace;font-weight:400;font-size:22px;color:var(--amar)}
-.reco label{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(--suave)}
-.reco input,.reco select,.reco textarea{background:var(--azul2);border:1px solid var(--linea);border-radius:6px;padding:10px 12px;min-height:34px;font-size:11px;color:#fff}
+.reco h3{margin:0;font-family:VT323,monospace;font-weight:400;font-size:32px;color:var(--amar)}
+.reco label{display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--suave)}
+.reco input,.reco select,.reco textarea{background:var(--azul2);border:1px solid var(--linea);border-radius:6px;padding:10px 12px;min-height:44px;font-size:16px;color:#fff}
 .reco .fila{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
 .reco fieldset{border:0;padding:0;margin:0;display:flex;gap:16px;flex-wrap:wrap}
-.reco fieldset legend{font-size:11px;color:var(--suave);margin-bottom:4px}
-.reco fieldset label{flex-direction:row;align-items:center;gap:8px;color:#fff;min-height:34px}
-.reco button[type=submit]{background:var(--amar);color:var(--hondo);border:0;border-radius:6px;padding:12px;min-height:38px;font-weight:800;font-size:12px;cursor:pointer}
+.reco fieldset legend{font-size:15px;color:var(--suave);margin-bottom:4px}
+.reco fieldset label{flex-direction:row;align-items:center;gap:8px;color:#fff;min-height:44px}
+.reco button[type=submit]{background:var(--amar);color:var(--hondo);border:0;border-radius:6px;padding:12px;min-height:48px;font-weight:800;font-size:17px;cursor:pointer}
 .reco button[disabled]{opacity:.6;cursor:wait}
-.reco .msj{font-size:11px;min-height:1.5em}
+.reco .msj{font-size:15px;min-height:1.5em}
 .reco .msj.ok{color:#9dffb0}.reco .msj.err{color:#ffb4ac}
-.reco .nota{grid-column:1/-1;color:var(--suave);font-size:11px}
+.reco .nota{grid-column:1/-1;color:var(--suave);font-size:14px}
 </style>
 <section id="v-reco" class="reco" hidden>
   <div class="intro">
@@ -186,7 +185,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   <p class="nota">Si ya está en el catálogo te avisamos acá mismo, así no recomendás algo que ya pasamos.</p>
 </section>
 
-<footer class="osd" style="padding:10px max(4vw,16px) 24px;color:var(--suave);font-size:13px" id="pie"></footer>
+<footer class="osd" style="padding:10px max(4vw,16px) 24px;color:var(--suave);font-size:18px" id="pie"></footer>
 
 <script>
 {
@@ -277,9 +276,20 @@ function ficha(x, li) {
       <dt>En los últimos 12 meses</dt><dd>${per ? "Sí, " + esc(x.dias_en_periodo) + (x.dias_en_periodo === 1 ? " día" : " días") : "No"}</dd>
       ${esSerie ? `<dt>¿Se está pasando?</dt><dd style="color:${x.se_pasa_ahora ? "var(--amar)" : "inherit"}">${x.se_pasa_ahora ? "¡Sí, ahora!" : "No"}</dd>` : ""}
     </dl>
-    ${hs.length ? `<div class="grilla"><div class="osd" style="font-size:15px">DÍAS Y HORARIOS</div>${hs.map(h => `<div><span>${esc(h.dias)}</span><span class="h">${esc(h.horas)}</span></div>`).join("")}<div style="font-size:11px;color:var(--suave)">Hora de Argentina, aproximada.</div></div>` : ""}`;
+    ${hs.length ? `<div class="grilla"><div class="osd" style="font-size:22px">DÍAS Y HORARIOS</div>${hs.map(h => `<div><span>${esc(h.dias)}</span><span class="h">${esc(h.horas)}</span></div>`).join("")}<div style="font-size:13px;color:var(--suave)">Hora de Argentina, aproximada.</div></div>` : ""}`;
   f.querySelector(".cerrar").onclick = () => { f.classList.remove("abierta"); fijo = null; };
-  if (matchMedia("(max-width:820px)").matches) f.classList.add("abierta");
+  if (matchMedia("(max-width:820px)").matches) { f.classList.add("abierta"); return; }
+  if (li) acomodar(li);
+}
+
+// la ficha baja (o sube) hasta la altura del título elegido, sin salirse de la lista
+function acomodar(li) {
+  const f = $("ficha"), cont = f.parentElement, lista = L.parentElement;
+  const actual = parseFloat(f.style.top) || 0, alto = f.offsetHeight;
+  const fila = li.getBoundingClientRect().top - cont.getBoundingClientRect().top;
+  if (fila >= actual && fila <= actual + alto - 60) return; // ya está al lado: no se mueve
+  const max = Math.max(0, lista.offsetHeight - alto);
+  f.style.top = Math.min(Math.max(0, fila - 10), max) + "px";
 }
 
 function generos() {
@@ -295,7 +305,7 @@ function pestana(t) {
   if (t !== "reco") {
     tipo = t === "series" ? "series" : "peliculas";
     $("l-ahora").hidden = tipo !== "series";
-    mostrar = PASO; fijo = null; generos(); render();
+    mostrar = PASO; fijo = null; $("ficha").style.top = "0px"; generos(); render();
     $("ficha").innerHTML = '<div class="vacia"><div class="osd">▶ PASÁ EL MOUSE</div>Pasá el mouse (o tocá) un título para ver su carátula, de qué trata y cuándo lo pasamos.</div>';
   }
   try { localStorage.setItem("rm-tab", t); } catch (e) {}
@@ -307,7 +317,7 @@ L.addEventListener("mouseover", e => { const li = e.target.closest("li[data-i]")
 L.addEventListener("click", e => { const li = e.target.closest("li[data-i]"); if (!li) return; fijo = +li.dataset.i; ficha(vistos[fijo], li); });
 L.addEventListener("keydown", e => { const li = e.target.closest("li[data-i]"); if (li && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); li.click(); } });
 L.addEventListener("mouseleave", () => { fijo = null; });
-["q", "gen", "dec", "ord", "ahora", "anio12"].forEach(id => $(id).addEventListener("input", () => { mostrar = PASO; render(); }));
+["q", "gen", "dec", "ord", "ahora", "anio12"].forEach(id => $(id).addEventListener("input", () => { mostrar = PASO; $("ficha").style.top = "0px"; render(); }));
 $("mas").onclick = () => { mostrar += PASO; render(); };
 $("t-series").onclick = () => pestana("series");
 $("t-pelis").onclick = () => pestana("pelis");
